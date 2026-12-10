@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "docs": {
+    "5b003dd9-112a-4e2c-bb9e-7967d0f4bccf": {
+      "path": "docs/password-screen-instructtions.md",
+      "nodeId": "2:269",
+      "fileId": "8b6bc544-1e4f-48de-93c4-56f634b50655",
+      "files": {
+        "docs/assets/password-screen-instructtions/2-350.png": "2b2acfc2532bf095995b2ba9638285311112cd0f",
+        "docs/assets/password-screen-instructtions/2-391.png": "52013924cc56866918b306729a211afea1a22a94",
+        "docs/password-screen-instructtions.md": "bf70128af85abdf3bf0270c7b47b36b700d9e333"
+      }
+    }
+  }
+}
